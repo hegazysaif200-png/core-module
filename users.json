@@ -1,0 +1,11 @@
+{
+  "nextId": 8,
+  "users": {
+    "6": {
+      "name": "update user",
+      "age": 23,
+      "email": "adduser@gmail.com",
+      "id": 6
+    }
+  }
+}
